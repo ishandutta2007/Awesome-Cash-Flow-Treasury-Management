@@ -179,13 +179,18 @@ Every repository below is **sorted by live GitHub Stars_Count in descending orde
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cash-Flow-Treasury-Management&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cash-Flow-Treasury-Management&Date)
+[![Star History Chart](https://www.star-history.com/svgr?repos=ishandutta2007/Awesome-Cash-Flow-Treasury-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cash-Flow-Treasury-Management&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this repository helpful for evaluating **Treasury Management Systems (TMS)**, **cash flow forecasting SaaS**, or **open-source financial ledgers**, please consider giving it a ⭐ on GitHub!
+Thank you for exploring this repository! 🙏 If you find it helpful for evaluating **Treasury Management Systems (TMS)**, **cash flow forecasting SaaS**, or **open-source financial ledgers**, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your finance, treasury, or engineering network
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
